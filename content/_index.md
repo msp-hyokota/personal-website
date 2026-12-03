@@ -174,6 +174,7 @@ Also on [Google Scholar](https://scholar.google.com/citations?user=NBHWoy4AAAAJ)
 
 ## Awards
 
+- **2026** – Best Presentation Award (最優秀賞), 3 Minute Thesis Competition, for "グラフ学習の深層展開で目指す解釈可能で軽量な機械学習", 41st Signal Processing Symposium.
 - **2023** – IEEE SPS Tokyo Joint Chapter Student Award, for "グラフカットを用いた符号付きグラフのバランス化", 37th Signal Processing Symposium.
 - **2021** – Signal Processing Young Researcher Encouragement Award, for "局所的な時間変動制約に基づく時変グラフ学習", 36th Signal Processing Symposium.
 

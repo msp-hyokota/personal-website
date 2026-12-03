@@ -1,14 +1,14 @@
 ---
-title: "Poster presentation at the 41st Signal Processing Symposium"
-date: 2026-11-27
+title: "Presented a poster at the 41st Signal Processing Symposium"
+date: 2026-12-02
 draft: false
-summary: "I will present \"深層展開を用いた Multifold グラフの学習と信号復元\" as a poster at the 41st Signal Processing Symposium in Hiroshima on December 2, 2026."
+summary: "I presented \"深層展開を用いた Multifold グラフの学習と信号復元\" as a poster at the 41st Signal Processing Symposium in Hiroshima."
 tags: ["presentation", "domestic", "graph signal processing"]
 ---
 
-I will present our work **深層展開を用いた Multifold グラフの学習と信号復元**
-as a poster at the 41st Signal Processing Symposium (第41回信号処理シンポジウム),
-held December 2–4, 2026 at 広島市文化交流会館, Hiroshima.
+I presented our work **深層展開を用いた Multifold グラフの学習と信号復元**
+as a poster at the 41st Signal Processing Symposium (第41回信号処理シンポジウム,
+December 2–4, 2026, 広島市文化交流会館, Hiroshima).
 
 Poster session 1-P-1 (信号処理基礎・最適化・学習): Wednesday, December 2,
 11:00–12:00, room ルミエール, poster 1-P-1-12.
