@@ -15,8 +15,8 @@ Also on [Google Scholar](https://scholar.google.com/citations?user=NBHWoy4AAAAJ)
 <div class="pub-entry">
 <div class="pub-title">Efficient learning of balanced signed graphs via sparse linear programming <span class="pub-tag pub-tag-journal">Journal</span></div>
 <div class="pub-authors">H. Yokota, H. Higashi, Y. Tanaka, G. Cheung</div>
-<div class="pub-venue">IEEE Transactions on Signal Processing (accepted, to appear)</div>
-<div class="pub-links"><a href="https://arxiv.org/abs/2506.01826">arXiv</a></div>
+<div class="pub-venue">IEEE Transactions on Signal Processing (early access)</div>
+<div class="pub-links"><a href="https://doi.org/10.1109/TSP.2026.3761968">DOI</a><a href="https://arxiv.org/abs/2506.01826">arXiv</a></div>
 </div>
 
 <div class="pub-entry">
